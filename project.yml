@@ -1,0 +1,57 @@
+name: UTron
+options:
+  bundleIdPrefix: com.yuripannaccio
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    # Universal app: 1 = iPhone, 2 = iPad.
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGNING_ALLOWED: "NO"
+    CODE_SIGNING_REQUIRED: "NO"
+
+targets:
+  UTron:
+    type: application
+    platform: iOS
+    sources:
+      - path: UTron
+    info:
+      path: UTron/Info.plist
+      properties:
+        CFBundleDisplayName: U_tron
+        CFBundleName: U_tron
+        UILaunchStoryboardName: ""
+        UIApplicationSupportsIndirectInputEvents: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yuripannaccio.utron
+        PRODUCT_NAME: UTron
+        INFOPLIST_FILE: UTron/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+        ENABLE_PREVIEWS: "YES"
+
+schemes:
+  UTron:
+    build:
+      targets:
+        UTron: all
+    run:
+      config: Debug
+    archive:
+      config: Release

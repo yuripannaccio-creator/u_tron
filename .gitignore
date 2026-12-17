@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Xcode / Swift
+*.xcodeproj/
+xcuserdata/
+DerivedData/
+build/
+.swiftpm/
+*.xcworkspace/
+!default.xcworkspace
+
+# Build products
+*.ipa
+*.app/
+Payload/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+*.cer
+secrets.*
+credentials.*
+
+# Editors
+.vscode/
+.idea/
